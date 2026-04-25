@@ -1,344 +1,449 @@
 <!DOCTYPE html>
-<html lang="it">
+<html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Privacy Policy – Arcobaleno Multiservice</title>
+  <title>Privacy Policy — 3ala Gamb</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
   <style>
+    :root {
+      --grad: linear-gradient(135deg, #E5321B, #FC6030);
+      --brand-start: #E5321B;
+      --brand-end:   #FC6030;
+      --ink:         #111111;
+      --ink-muted:   #6B6B6B;
+      --rule:        #E8E8E8;
+      --bg:          #FFFFFF;
+      --surface:     #F9F9F9;
+    }
+
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
 
     body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-      background: #F8F9FA;
-      color: #2B2D42;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: 'Inter', system-ui, sans-serif;
+      font-size: 15px;
       line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
     }
 
+    /* ── HEADER ── */
     header {
-      background: #006D77;
-      color: #fff;
-      padding: 40px 24px 32px;
+      background: var(--grad);
+      padding: 52px 24px 44px;
       text-align: center;
     }
-    header .logo-arc {
+
+    .app-name {
       display: inline-block;
-      width: 64px;
-      height: 64px;
-      background: #FFD166;
-      border-radius: 16px;
-      margin-bottom: 16px;
-      line-height: 64px;
-      font-size: 36px;
-      font-weight: 700;
-      color: #006D77;
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+      color: rgba(255,255,255,.75);
+      margin-bottom: 14px;
     }
+
     header h1 {
-      font-size: 1.8rem;
-      font-weight: 700;
-      margin-bottom: 6px;
-    }
-    header p {
-      font-size: 0.95rem;
-      opacity: 0.85;
-    }
-
-    .badge-row {
-      display: flex;
-      justify-content: center;
-      gap: 12px;
-      margin-top: 16px;
-      flex-wrap: wrap;
-    }
-    .badge {
-      background: rgba(255,255,255,0.15);
-      border: 1px solid rgba(255,255,255,0.3);
-      border-radius: 20px;
-      padding: 4px 14px;
-      font-size: 0.8rem;
-      letter-spacing: 0.02em;
-    }
-
-    main {
-      max-width: 760px;
-      margin: 40px auto;
-      padding: 0 24px 60px;
+      font-size: clamp(1.8rem, 4vw, 2.6rem);
+      font-weight: 600;
+      color: #fff;
+      letter-spacing: -.02em;
+      line-height: 1.2;
     }
 
     .meta {
-      font-size: 0.85rem;
-      color: #6C757D;
-      margin-bottom: 36px;
-      padding-bottom: 16px;
-      border-bottom: 1px solid #dee2e6;
+      margin-top: 14px;
+      font-size: 12px;
+      color: rgba(255,255,255,.65);
     }
 
-    h2 {
-      font-size: 1.15rem;
-      font-weight: 700;
-      color: #006D77;
-      margin: 36px 0 12px;
-      padding-left: 12px;
-      border-left: 4px solid #FFD166;
+    /* ── LAYOUT ── */
+    .wrapper {
+      max-width: 700px;
+      margin: 0 auto;
+      padding: 0 24px 80px;
     }
 
-    p { margin-bottom: 12px; }
-
-    ul {
-      margin: 8px 0 12px 20px;
-    }
-    ul li { margin-bottom: 6px; }
-
-    .card {
-      background: #fff;
-      border-radius: 12px;
-      padding: 20px 24px;
-      margin: 12px 0;
-      box-shadow: 0 2px 8px rgba(0,0,0,0.06);
-    }
-    .card strong {
-      color: #006D77;
-      display: block;
-      margin-bottom: 4px;
-      font-size: 0.95rem;
-    }
-    .card p { margin: 0; font-size: 0.9rem; color: #495057; }
-
-    .highlight {
-      background: #e8f4f5;
-      border-left: 4px solid #006D77;
-      border-radius: 0 8px 8px 0;
-      padding: 14px 18px;
-      margin: 16px 0;
-      font-size: 0.92rem;
+    /* ── TOC ── */
+    nav.toc {
+      margin: 40px 0 0;
+      border: 1px solid var(--rule);
+      border-radius: 8px;
+      padding: 24px 28px;
     }
 
-    table {
-      width: 100%;
-      border-collapse: collapse;
-      margin: 12px 0;
-      font-size: 0.88rem;
-    }
-    th {
-      background: #006D77;
-      color: #fff;
-      padding: 10px 14px;
-      text-align: left;
+    .toc-label {
+      font-size: 10px;
       font-weight: 600;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+      color: var(--ink-muted);
+      margin-bottom: 14px;
     }
-    td {
-      padding: 10px 14px;
-      border-bottom: 1px solid #dee2e6;
-      vertical-align: top;
-    }
-    tr:nth-child(even) td { background: #f8f9fa; }
 
-    a { color: #006D77; text-decoration: none; }
+    .toc ol {
+      list-style: none;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 4px 24px;
+    }
+
+    @media (max-width: 500px) { .toc ol { grid-template-columns: 1fr; } }
+
+    .toc a {
+      font-size: 13.5px;
+      color: var(--ink);
+      text-decoration: none;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      padding: 4px 0;
+      transition: color .15s;
+    }
+
+    .toc a:hover { color: var(--brand-start); }
+
+    .toc a .n {
+      font-size: 10px;
+      font-weight: 600;
+      background: var(--grad);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      min-width: 18px;
+    }
+
+    /* ── SECTIONS ── */
+    .section { padding-top: 52px; }
+
+    .section h2 {
+      font-size: 1.15rem;
+      font-weight: 600;
+      letter-spacing: -.01em;
+      color: var(--ink);
+      margin-bottom: 16px;
+      padding-bottom: 14px;
+      border-bottom: 1px solid var(--rule);
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .section h2 .num {
+      font-size: 11px;
+      font-weight: 600;
+      background: var(--grad);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+
+    .section h3 {
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: .1em;
+      text-transform: uppercase;
+      color: var(--ink-muted);
+      margin: 24px 0 10px;
+    }
+
+    .section p { margin-bottom: 12px; }
+
+    .section ul {
+      list-style: none;
+      margin: 8px 0 12px;
+    }
+
+    .section ul li {
+      padding: 8px 0 8px 16px;
+      border-bottom: 1px solid var(--rule);
+      position: relative;
+      font-size: 14.5px;
+    }
+
+    .section ul li::before {
+      content: '';
+      position: absolute;
+      left: 0;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 4px;
+      height: 4px;
+      border-radius: 50%;
+      background: var(--grad);
+    }
+
+    .section ul li:last-child { border-bottom: none; }
+
+    /* ── TABLES ── */
+    .table-wrap {
+      overflow-x: auto;
+      margin: 12px 0;
+      border: 1px solid var(--rule);
+      border-radius: 8px;
+    }
+
+    table { width: 100%; border-collapse: collapse; font-size: 13.5px; }
+
+    thead tr { background: var(--surface); }
+
+    thead th {
+      padding: 10px 16px;
+      text-align: left;
+      font-size: 10px;
+      font-weight: 600;
+      letter-spacing: .1em;
+      text-transform: uppercase;
+      color: var(--ink-muted);
+      border-bottom: 1px solid var(--rule);
+    }
+
+    tbody tr { border-bottom: 1px solid var(--rule); }
+    tbody tr:last-child { border-bottom: none; }
+    tbody td { padding: 11px 16px; vertical-align: top; }
+    tbody td:first-child { font-weight: 500; }
+
+    /* ── CALLOUT ── */
+    .callout {
+      background: var(--surface);
+      border-left: 3px solid var(--brand-start);
+      padding: 14px 18px;
+      margin: 14px 0;
+      font-size: 14px;
+      border-radius: 0 6px 6px 0;
+    }
+
+    .callout.highlight {
+      background: linear-gradient(135deg, rgba(229,50,27,.05), rgba(252,96,48,.05));
+      border-left-color: var(--brand-end);
+    }
+
+    /* ── PATH ── */
+    .path {
+      font-size: 12px;
+      background: var(--surface);
+      border: 1px solid var(--rule);
+      padding: 1px 7px;
+      border-radius: 4px;
+      font-family: ui-monospace, monospace;
+    }
+
+    /* ── STEPS ── */
+    .steps { list-style: none; margin: 12px 0; counter-reset: steps; }
+
+    .steps li {
+      counter-increment: steps;
+      padding: 10px 0 10px 38px;
+      position: relative;
+      border-bottom: 1px solid var(--rule);
+      font-size: 14.5px;
+    }
+
+    .steps li:last-child { border-bottom: none; }
+
+    .steps li::before {
+      content: counter(steps);
+      position: absolute;
+      left: 0;
+      top: 12px;
+      width: 24px;
+      height: 24px;
+      background: var(--grad);
+      color: #fff;
+      font-size: 11px;
+      font-weight: 600;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    a { color: var(--brand-start); text-decoration: none; }
     a:hover { text-decoration: underline; }
 
+    /* ── FOOTER ── */
     footer {
       text-align: center;
-      padding: 24px;
-      font-size: 0.82rem;
-      color: #6C757D;
-      border-top: 1px solid #dee2e6;
+      padding: 32px 24px;
+      border-top: 1px solid var(--rule);
+      font-size: 12px;
+      color: var(--ink-muted);
     }
+
+    footer a { color: var(--brand-start); }
+    footer strong { color: var(--ink); }
   </style>
 </head>
 <body>
 
 <header>
-  <div class="logo-arc">A</div>
+  <div class="app-name">3ala Gamb</div>
   <h1>Privacy Policy</h1>
-  <p>Arcobaleno Multiservice S.r.l.</p>
-  <div class="badge-row">
-    <span class="badge">Arcobaleno Multiservice (Operaio)</span>
-    <span class="badge">Arcobaleno Multiservice Manager</span>
-  </div>
+  <p class="meta">Effective 25 April 2026 &nbsp;·&nbsp; Last Updated 25 April 2026</p>
 </header>
 
-<main>
-  <p class="meta">Ultimo aggiornamento: 19 aprile 2025 &nbsp;·&nbsp; Versione 1.0</p>
+<div class="wrapper">
 
-  <p>
-    La presente Informativa sulla Privacy descrive come <strong>Arcobaleno Multiservice S.r.l.</strong>
-    raccoglie, utilizza e protegge i dati personali degli utenti che utilizzano le nostre applicazioni
-    mobili: <em>Arcobaleno Multiservice</em> (app per i dipendenti) e
-    <em>Arcobaleno Multiservice Manager</em> (app per i responsabili).
-  </p>
-  <p>
-    Utilizzando le app, l'utente accetta le pratiche descritte in questa informativa, nel rispetto
-    del Regolamento (UE) 2016/679 (GDPR) e del D.Lgs. 196/2003 (Codice Privacy italiano).
-  </p>
+  <nav class="toc" aria-label="Table of contents">
+    <p class="toc-label">Contents</p>
+    <ol>
+      <li><a href="#s1"><span class="n">01</span> Introduction</a></li>
+      <li><a href="#s2"><span class="n">02</span> Categories of Data Collected</a></li>
+      <li><a href="#s3"><span class="n">03</span> GPS and Location Data</a></li>
+      <li><a href="#s4"><span class="n">04</span> Data Retention</a></li>
+      <li><a href="#s5"><span class="n">05</span> Children's Privacy</a></li>
+      <li><a href="#s6"><span class="n">06</span> Security</a></li>
+      <li><a href="#s7"><span class="n">07</span> Account Deletion</a></li>
+      <li><a href="#s8"><span class="n">08</span> Changes to This Policy</a></li>
+    </ol>
+  </nav>
 
   <!-- 1 -->
-  <h2>1. Titolare del trattamento</h2>
-  <div class="card">
-    <strong>Arcobaleno Multiservice S.r.l.</strong>
-    <p>Per esercitare i tuoi diritti o per qualsiasi richiesta relativa alla privacy, contattaci a:<br/>
-    <a href="mailto:amir.hamouda99@gmail.com">amir.hamouda99@gmail.com</a></p>
-  </div>
+  <section class="section" id="s1">
+    <h2><span class="num">01</span> Introduction</h2>
+    <p>This Privacy Policy (the "<strong>Policy</strong>") describes how <strong>3ala Gamb</strong> collects, uses, stores, shares, and protects data of Users in connection with the mobile application and related services (the "<strong>Service</strong>").</p>
+    <p>This Policy applies to data collected through the 3ala Gamb mobile application for Android and iOS.</p>
+    <div class="callout">
+      <strong>Please read this Policy carefully.</strong> By using the Service, you acknowledge that you have read and understood this Policy.
+    </div>
+    <p>For any question, request, or complaint contact <a href="mailto:info@3alagamb.com">info@3alagamb.com</a>.</p>
+  </section>
 
   <!-- 2 -->
-  <h2>2. Dati raccolti</h2>
-  <p>Le app raccolgono le seguenti categorie di dati personali:</p>
+  <section class="section" id="s2">
+    <h2><span class="num">02</span> Categories of Data Collected</h2>
+    <p>We collect only data strictly necessary to provide the Service.</p>
 
-  <table>
-    <thead>
-      <tr><th>Categoria</th><th>Dati specifici</th><th>App</th></tr>
-    </thead>
-    <tbody>
-      <tr>
-        <td>Dati identificativi</td>
-        <td>Nome, cognome, indirizzo email, numero di telefono</td>
-        <td>Entrambe</td>
-      </tr>
-      <tr>
-        <td>Credenziali di accesso</td>
-        <td>Email e password (gestite tramite Firebase Authentication)</td>
-        <td>Entrambe</td>
-      </tr>
-      <tr>
-        <td>Posizione geografica (GPS)</td>
-        <td>Coordinate GPS al momento del check-in e check-out del turno lavorativo</td>
-        <td>App Operaio</td>
-      </tr>
-      <tr>
-        <td>Posizione geografica (GPS)</td>
-        <td>Coordinate GPS per visualizzare edifici sulla mappa</td>
-        <td>App Manager</td>
-      </tr>
-      <tr>
-        <td>Immagini</td>
-        <td>Foto del profilo utente (scattata con fotocamera o selezionata dalla libreria)</td>
-        <td>App Manager</td>
-      </tr>
-      <tr>
-        <td>Dati lavorativi</td>
-        <td>Turni assegnati, presenze, richieste di ferie/permessi, indirizzo degli edifici</td>
-        <td>Entrambe</td>
-      </tr>
-      <tr>
-        <td>Dati tecnici</td>
-        <td>Indirizzo IP, user-agent del dispositivo (solo per audit trail interno)</td>
-        <td>Entrambe</td>
-      </tr>
-    </tbody>
-  </table>
+    <h3>2.1 Data You Provide Directly (authenticated users only)</h3>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Data Category</th><th>Examples</th></tr></thead>
+        <tbody>
+          <tr><td>Account data</td><td>Full name, email address, hashed password</td></tr>
+          <tr><td>Profile data</td><td>Profile picture (optional)</td></tr>
+          <tr><td>Favorite locations</td><td>Up to 3 favourite locations (optional)</td></tr>
+          <tr><td>Support communications</td><td>Content of emails or enquiries sent to us</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3>2.2 Data Stored Locally on Your Device Only</h3>
+    <p>The following data is stored <strong>exclusively on your device</strong> and never transmitted to our servers:</p>
+    <ul>
+      <li><strong>Recent searches</strong> for quick re-selection</li>
+      <li><strong>Application preferences</strong> such as language selection</li>
+      <li><strong>Cached map tiles</strong> to maximise performance</li>
+    </ul>
+    <p>This data is cleared when the app is uninstalled or local storage is cleared through device settings.</p>
+
+    <h3>2.3 Data from Third-Party Sign-In Providers</h3>
+    <p>If you sign in using Google Sign-In or Apple Sign-In, the provider will share your email address and full name with us. We do not receive any additional data.</p>
+
+    <h3>2.4 No Sale of Personal Data</h3>
+    <div class="callout highlight">
+      <strong>We do not, and will never, sell your personal data to any third party.</strong> We do not share your personal data with third parties for their own marketing or advertising purposes.
+    </div>
+  </section>
 
   <!-- 3 -->
-  <h2>3. Finalità e base giuridica del trattamento</h2>
+  <section class="section" id="s3">
+    <h2><span class="num">03</span> GPS and Location Data</h2>
+    <p>Because the Service is a public-transport routing application, <strong>location data is central to its functionality</strong>.</p>
 
-  <div class="card">
-    <strong>Gestione del rapporto di lavoro</strong>
-    <p>Registrazione delle presenze tramite geolocalizzazione GPS, gestione dei turni, richieste di ferie e permessi. Base giuridica: esecuzione del contratto (art. 6, par. 1, lett. b GDPR).</p>
-  </div>
-  <div class="card">
-    <strong>Autenticazione e sicurezza</strong>
-    <p>Verifica dell'identità dell'utente e protezione dell'accesso alle funzionalità dell'app. Base giuridica: legittimo interesse (art. 6, par. 1, lett. f GDPR).</p>
-  </div>
-  <div class="card">
-    <strong>Gestione operativa</strong>
-    <p>Visualizzazione degli edifici sulla mappa, gestione degli ordini e dell'inventario. Base giuridica: esecuzione del contratto.</p>
-  </div>
-  <div class="card">
-    <strong>Adempimenti legali</strong>
-    <p>Conservazione dei dati di accesso e delle presenze per obblighi di legge in materia di lavoro. Base giuridica: obbligo legale (art. 6, par. 1, lett. c GDPR).</p>
-  </div>
+    <h3>3.1 When Location is Accessed</h3>
+    <p>3ala Gamb accesses your GPS location <strong>only when the application is open in the foreground</strong>. Your location is never tracked in the background or when the application is closed.</p>
+
+    <h3>3.2 What We Do with Your Location</h3>
+    <ul>
+      <li><strong>Displaying the map:</strong> Your position is shown on the map and used to centre the view.</li>
+      <li><strong>Defaulting the route origin:</strong> Your position is pre-filled as the origin for a new route search.</li>
+      <li><strong>Computing routes:</strong> Origin and destination coordinates are sent to our backend to compute transit routes.</li>
+    </ul>
+
+    <h3>3.3 How to Revoke Location Permission</h3>
+    <ul>
+      <li><strong>Android:</strong> <span class="path">Settings › Apps › 3ala Gamb › Permissions › Location</span></li>
+      <li><strong>iOS:</strong> <span class="path">Settings › Privacy &amp; Security › Location Services › 3ala Gamb</span></li>
+    </ul>
+    <p>If you revoke location permission, the Service will still function but you will need to enter the route origin manually.</p>
+  </section>
 
   <!-- 4 -->
-  <h2>4. Modalità di raccolta della posizione GPS</h2>
-  <p>
-    La posizione GPS viene raccolta <strong>esclusivamente durante le operazioni di check-in e check-out</strong>
-    di un turno lavorativo. L'app non traccia la posizione in background né in modo continuativo.
-  </p>
-  <div class="highlight">
-    La precisione GPS richiesta è pari o inferiore a 25 metri. Il dipendente deve trovarsi entro
-    50 metri dall'edificio assegnato per completare il check-in.
-  </div>
+  <section class="section" id="s4">
+    <h2><span class="num">04</span> Data Retention</h2>
+    <p>We retain personal data only for as long as necessary to fulfil the purposes for which it was collected.</p>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Data Category</th><th>Retention Period</th></tr></thead>
+        <tbody>
+          <tr><td>Account data (name, email, hashed password)</td><td>Active while account exists; deleted immediately upon account deletion</td></tr>
+          <tr><td>Profile picture</td><td>Kept while uploaded; deleted immediately upon removal or account deletion</td></tr>
+          <tr><td>Favourite locations</td><td>Active while account exists; deleted immediately upon account deletion</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3>4.1 Anonymisation on Account Deletion</h3>
+    <p>When you delete your Account, we <strong>immediately and permanently</strong> delete all personal identifiers — name, email, hashed password, profile photo, and favourite locations.</p>
+  </section>
 
   <!-- 5 -->
-  <h2>5. Condivisione dei dati con terze parti</h2>
-  <p>I dati vengono trattati esclusivamente dai seguenti fornitori di servizi tecnologici:</p>
-  <ul>
-    <li><strong>Google Firebase</strong> (Firestore, Authentication, Cloud Functions, Storage, Cloud Messaging) – archiviazione dati, autenticazione utenti, logica di backend. Server nella regione <em>europe-west8</em> (Milano, Italia).</li>
-    <li><strong>Google Maps Platform</strong> – geocodifica inversa delle coordinate GPS, visualizzazione mappe.</li>
-  </ul>
-  <p>
-    I dati <strong>non vengono venduti, ceduti o comunicati</strong> a terze parti per finalità di marketing
-    o profilazione.
-  </p>
+  <section class="section" id="s5">
+    <h2><span class="num">05</span> Children's Privacy</h2>
+    <div class="callout">
+      The Service is <strong>not intended for, and is not directed at, children under thirteen (13) years of age</strong>.
+    </div>
+  </section>
 
   <!-- 6 -->
-  <h2>6. Conservazione dei dati</h2>
-  <p>I dati personali sono conservati per il tempo strettamente necessario alle finalità indicate:</p>
-  <ul>
-    <li>Dati di presenze e turni: conservati per la durata del rapporto di lavoro e per i successivi 5 anni (obblighi di legge).</li>
-    <li>Foto del profilo: eliminate alla chiusura dell'account o su richiesta dell'utente.</li>
-    <li>Dati tecnici (IP, user-agent): conservati per 12 mesi ai fini di sicurezza.</li>
-  </ul>
+  <section class="section" id="s6">
+    <h2><span class="num">06</span> Security of Your Personal Data</h2>
+    <p>We implement appropriate technical and organisational measures to protect your personal data:</p>
+    <ul>
+      <li><strong>Encryption in transit:</strong> All communications use HTTPS/TLS.</li>
+      <li><strong>Encryption at rest:</strong> Databases and file storage are encrypted at rest.</li>
+      <li><strong>Access controls:</strong> Production access is restricted on a need-to-know basis with strong authentication.</li>
+      <li><strong>Password hashing:</strong> Passwords are stored using industry-standard hashing and never in plain text.</li>
+    </ul>
+    <p>No method of internet transmission is 100% secure. In the event of a breach likely to affect your rights, we will notify you and the competent supervisory authority within the timeframes required by applicable law.</p>
+  </section>
 
   <!-- 7 -->
-  <h2>7. Diritti dell'interessato</h2>
-  <p>In conformità al GDPR, ogni utente ha il diritto di:</p>
-  <ul>
-    <li><strong>Accesso</strong> – richiedere copia dei propri dati personali trattati.</li>
-    <li><strong>Rettifica</strong> – correggere dati inesatti o incompleti.</li>
-    <li><strong>Cancellazione</strong> – richiedere l'eliminazione dei propri dati ("diritto all'oblio").</li>
-    <li><strong>Limitazione</strong> – richiedere la limitazione del trattamento in determinati casi.</li>
-    <li><strong>Portabilità</strong> – ricevere i propri dati in formato strutturato e leggibile da macchina.</li>
-    <li><strong>Opposizione</strong> – opporsi al trattamento basato su legittimo interesse.</li>
-    <li><strong>Revoca del consenso</strong> – revocare in qualsiasi momento eventuali consensi prestati.</li>
-  </ul>
-  <p>
-    Per esercitare uno qualsiasi di questi diritti, inviare una richiesta a
-    <a href="mailto:amir.hamouda99@gmail.com">amir.hamouda99@gmail.com</a>.
-    La risposta sarà fornita entro 30 giorni.
-  </p>
+  <section class="section" id="s7">
+    <h2><span class="num">07</span> Account Deletion</h2>
+    <p>You may delete your Account at any time by either:</p>
+    <ol class="steps">
+      <li>Using the in-app deletion function: <span class="path">Profile › Delete Account</span></li>
+      <li>Sending a written request to <a href="mailto:info@3alagamb.com">info@3alagamb.com</a></li>
+    </ol>
+    <div class="callout highlight" style="margin-top:16px;">
+      Account deletion is <strong>immediate and permanent</strong>. All personal identifiers are removed from our active systems. You may continue using the Service as a Guest User.
+    </div>
+  </section>
 
   <!-- 8 -->
-  <h2>8. Sicurezza dei dati</h2>
-  <p>
-    Adottiamo misure tecniche e organizzative adeguate per proteggere i dati personali da accessi
-    non autorizzati, perdite o distruzioni accidentali, tra cui:
-  </p>
-  <ul>
-    <li>Crittografia dei dati in transito (HTTPS/TLS).</li>
-    <li>Autenticazione sicura tramite Firebase Authentication.</li>
-    <li>Accesso ai dati limitato al personale autorizzato tramite Cloud Functions.</li>
-    <li>Infrastruttura ospitata in data center Google nella regione europea (europa-ovest8).</li>
-  </ul>
+  <section class="section" id="s8">
+    <h2><span class="num">08</span> Changes to This Policy</h2>
+    <p>We may update this Policy to reflect changes in law, technology, or our business practices. When we do:</p>
+    <ul>
+      <li>The "Last Updated" date at the top of this Policy will be updated.</li>
+      <li>The updated Policy will be published at <a href="https://3alagamb.com" target="_blank" rel="noopener">3alagamb.com</a>.</li>
+      <li>For material changes, we will notify you by email and seek renewed consent where required by law.</li>
+    </ul>
+    <p>Continued use of the Service after the effective date constitutes acknowledgement of the updated Policy.</p>
+  </section>
 
-  <!-- 9 -->
-  <h2>9. Minori</h2>
-  <p>
-    Le app sono destinate esclusivamente a dipendenti adulti. Non raccogliamo consapevolmente
-    dati di minori di 18 anni. Qualora venissimo a conoscenza di dati raccolti da minori,
-    provvederemo alla loro immediata cancellazione.
-  </p>
-
-  <!-- 10 -->
-  <h2>10. Modifiche alla presente informativa</h2>
-  <p>
-    Ci riserviamo il diritto di aggiornare questa informativa in qualsiasi momento.
-    Le modifiche saranno pubblicate su questa pagina con l'aggiornamento della data in cima.
-    Per modifiche sostanziali, gli utenti saranno informati tramite notifica nell'app.
-  </p>
-
-  <!-- 11 -->
-  <h2>11. Contatti e reclami</h2>
-  <p>
-    Per qualsiasi domanda relativa a questa informativa o al trattamento dei tuoi dati personali,
-    contattaci a: <a href="mailto:amir.hamouda99@gmail.com">amir.hamouda99@gmail.com</a>
-  </p>
-  <p>
-    Hai inoltre il diritto di proporre reclamo al Garante per la protezione dei dati personali
-    (<a href="https://www.garanteprivacy.it" target="_blank" rel="noopener">www.garanteprivacy.it</a>).
-  </p>
-</main>
+</div>
 
 <footer>
-  &copy; 2025 Arcobaleno Multiservice S.r.l. &nbsp;·&nbsp; Tutti i diritti riservati<br/>
-  <a href="mailto:amir.hamouda99@gmail.com">amir.hamouda99@gmail.com</a>
+  <p><strong>3ala Gamb</strong> &nbsp;·&nbsp; Cairo Public Transit Application</p>
+  <p style="margin-top:6px;">Questions? <a href="mailto:info@3alagamb.com">info@3alagamb.com</a></p>
+  <p style="margin-top:12px; font-size:11px;">Document prepared 25 April 2026</p>
 </footer>
 
 </body>
